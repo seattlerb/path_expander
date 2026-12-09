@@ -1,3 +1,9 @@
+=== 2.0.2 / 2026-12-09
+
+* 1 bug fix:
+
+  * Fixed normalizing of absolute paths. (teoljungberg)
+
 === 2.0.1 / 2026-01-08
 
 * 4 bug fixes:
